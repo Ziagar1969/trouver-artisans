@@ -1,0 +1,60 @@
+/* Variables de la charte graphique Auvergne-Rhône-Alpes */
+:root {
+  --bleu-clair: #f1f8fc;
+  --bleu-principal: #0074c7;
+  --bleu-fonce: #00497c;
+  --noir: #384050;
+  --rouge-alerte: #cd2c2e;
+  --vert-validation: #82b864;
+}
+
+/* Configuration globale et accessibilité */
+body {
+  font-family: 'Graphik', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: var(--noir);
+  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  color: var(--bleu-fonce);
+  font-weight: 700;
+}
+
+/* Styles utilitaires personnalisés */
+.bg-aura-light {
+  background-color: var(--bleu-clair);
+}
+
+.bg-aura-primary {
+  background-color: var(--bleu-principal);
+}
+
+.bg-aura-dark {
+  background-color: var(--bleu-fonce);
+}
+
+.text-aura-primary {
+  color: var(--bleu-principal);
+}
+
+.text-aura-dark {
+  color: var(--bleu-fonce);
+}
+
+.btn-aura {
+  background-color: var(--bleu-principal);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.btn-aura:hover,
+.btn-aura:focus {
+  background-color: var(--bleu-fonce);
+  color: #ffffff;
+}
