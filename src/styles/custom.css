@@ -58,3 +58,11 @@ h1, h2, h3 {
   background-color: var(--bleu-fonce);
   color: #ffffff;
 }
+
+
+/* Arrondis uniformes fidèles à la maquette Figma */
+.card,
+.form-control,
+.btn {
+  border-radius: 10px;
+}
