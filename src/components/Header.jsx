@@ -14,8 +14,10 @@ const Header = () => {
   };
 
   return (
-    <header className=" py-4 shadow-sm" style={{ backgroundColor: 'var(--bleu-clair)' }}>
-      <nav className="navbar navbar-expand-lg container  px-3 align-items-center">
+   <header className="sticky-top py-2 mt-0 shadow-sm" style={{ backgroundColor: 'var(--bleu-clair)' }}>
+
+      <nav className="navbar navbar-expand-lg container-fluid px-4 px-lg-5 align-items-center">
+
         
         {/* 1. Le Logo (renvoie vers l'accueil "/") */}
         <Link className="navbar-brand m-3 ms-0 p-0" to="/">

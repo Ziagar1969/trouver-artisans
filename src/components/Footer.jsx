@@ -4,7 +4,8 @@ import { Link } from "react-router-dom";
 const Footer = () => {
     return (
        <footer className="py-5 mt-5 text-white" style={{ backgroundColor: "var(--bleu-fonce)"}}>
-        <div className="container">
+       <div className="container-fluid px-4 px-lg-5">
+
         <div className="row gy-4 text-center text-md-start align-items-center">
 
         {/* Colonne 1 : Le Logo */}
